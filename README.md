@@ -156,9 +156,7 @@ Mô hình giải thích 66,5% sự biến thiên của mức độ hài lòng th
 
 **Phương trình Hồi quy**
 
-Phương trình hồi quy chưa chuẩn hóa:
-
-$$\text{MEAN\_HL} = 0,095 + 0,468(\text{MEAN\_CL}) + 0,473(\text{MEAN\_NT})$$
+`MEAN_HL = 0,095 + 0,468(MEAN_CL) + 0,473(MEAN_NT)`
 
 **So sánh Mức độ Tác động**
 
