@@ -2,7 +2,6 @@
 
 Dự án nghiên cứu định lượng nhằm đánh giá mức độ hài lòng của sinh viên đối với Cổng thông tin điện tử Đại học Kinh tế Quốc dân (NEU). Nghiên cứu kết hợp Mô hình Chấp nhận Công nghệ (TAM) và Mô hình Thành công Hệ thống Thông tin của DeLone & McLean, sử dụng Microsoft Excel để xử lý dữ liệu và SPSS để thực hiện các phân tích thống kê.
 
----
 
 ## 1. Tổng quan Dự án
 
@@ -17,7 +16,6 @@ Nghiên cứu tập trung đánh giá mức độ hài lòng của sinh viên đ
 * Phân tích mức độ ảnh hưởng của các nhân tố đến sự hài lòng bằng hồi quy tuyến tính bội.
 * Đề xuất giải pháp cải thiện hiệu năng hệ thống và trải nghiệm người dùng dựa trên kết quả phân tích.
 
----
 
 ## 2. Mô hình Nghiên cứu
 
@@ -36,7 +34,6 @@ Nghiên cứu đề xuất 5 nhân tố độc lập ảnh hưởng đến mức
 
 Các nhân tố được đo lường thông qua thang Likert 5 mức độ.
 
----
 
 ## 3. Phương pháp Nghiên cứu & Quy trình Phân tích
 
@@ -66,7 +63,6 @@ Các nhân tố được đo lường thông qua thang Likert 5 mức độ.
 Thu thập khảo sát → Làm sạch dữ liệu → Thống kê mô tả → Kiểm định độ tin cậy → EFA → Tương quan Pearson → Hồi quy tuyến tính bội → Phân tích kết quả & đề xuất
 ```
 
----
 
 ## 4. Kết quả Phân tích Nổi bật
 
@@ -181,7 +177,6 @@ Kết quả khảo sát cho thấy hai khía cạnh cần được chú ý:
 
 Các kết quả trên phản ánh trải nghiệm và đánh giá chủ quan của người tham gia khảo sát. Cần thực hiện kiểm thử kỹ thuật bổ sung để xác định nguyên nhân cụ thể của các vấn đề hiệu năng.
 
----
 
 ## 5. Đề xuất Giải pháp
 
@@ -219,8 +214,6 @@ Dựa trên kết quả phân tích thống kê và trải nghiệm được ph�
   * Xem xét tích hợp Chatbot AI để giải đáp các câu hỏi phổ biến.
   * Tăng cường nguồn lực hỗ trợ kỹ thuật trong các giai đoạn có nhu cầu truy cập cao.
 
----
-
 ## 6. Hạn chế của Nghiên cứu
 
 * **Tính đại diện của mẫu:** Mẫu khảo sát tập trung nhiều vào sinh viên năm hai (69,7%), có thể hạn chế khả năng khái quát kết quả cho các khóa sinh viên khác.
@@ -230,7 +223,6 @@ Dựa trên kết quả phân tích thống kê và trải nghiệm được ph�
 
 Các nghiên cứu trong tương lai có thể mở rộng mẫu khảo sát sang nhiều khóa, kết hợp phỏng vấn định tính và bổ sung dữ liệu kiểm thử kỹ thuật như thời gian phản hồi, độ trễ mạng và khả năng sẵn sàng của hệ thống.
 
----
 
 ## 7. Công cụ & Kỹ thuật
 
@@ -244,7 +236,6 @@ Các nghiên cứu trong tương lai có thể mở rộng mẫu khảo sát san
 | **Pearson Correlation** | Phân tích mối quan hệ giữa các biến |
 | **Multiple Linear Regression** | Đánh giá mô hình và mức độ tác động của các nhân tố |
 
----
 
 ## 8. Kết luận
 
@@ -254,7 +245,6 @@ Kết quả cho thấy cả hai nhân tố đều có mối quan hệ thuận ch
 
 Dự án thể hiện quy trình phân tích dữ liệu học thuật từ khâu chuẩn bị dữ liệu, thực hiện kiểm định thống kê, diễn giải kết quả đến xây dựng các đề xuất cải thiện dựa trên dữ liệu.
 
----
 
 * **Loại dự án:** Nghiên cứu học thuật · Phân tích dữ liệu định lượng
 * **Dữ liệu:** Khảo sát trực tuyến (201 mẫu hợp lệ)
